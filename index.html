@@ -3,51 +3,63 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>陳庭萱|我的網頁</title>
+  <title>陳庭萱 | Cinematic Portfolio</title>
   <link rel="stylesheet" href="styles.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Noto+Sans+TC:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- 引入電影感的粗體與細體組合 -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@300;400&family=Noto+Sans+TC:wght@300;700&display=swap" rel="stylesheet">
 </head>
-<body>
+<body class="movie-theme">
 
 <header class="navbar">
   <div class="container">
-    <div class="logo">Chen</div>
+    <div class="logo">CHEN.FILM</div>
     <nav class="nav">
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a href="#about">PROJECTS</a>
+      <a href="#contact">CONTACT</a>
     </nav>
   </div>
 </header>
 
-<section class="hero">
-  <div class="container hero-content">
-    <h1 class="hero-name">陳庭萱</h1>
-    <p class="hero-tagline">
-      專注打造高效且易用的網站體驗
-    </p>
-    <div class="hero-buttons">
-      <a href="#about" class="btn btn-primary">作品集</a>
-      <a href="#contact" class="btn btn-secondary">聯繫我</a>
+<section class="hero cinematic-frame">
+  <div class="hero-overlay"></div>
+  <div class="container hero-layout">
+    <div class="hero-content">
+      <h1 class="hero-name">陳庭萱</h1>
+      <p class="hero-tagline">AN INTERACTIVE WEB EXPERIENCE</p>
+      <div class="hero-buttons">
+        <a href="#about" class="btn btn-action">VIEW WORK</a>
+        <a href="#contact" class="btn btn-ghost">GET IN TOUCH</a>
+      </div>
+    </div>
+    <div class="hero-image-container">
+       <img src="watermarked_img_13391894068141202305.png" alt="Hero" class="movie-poster-img">
     </div>
   </div>
 </section>
 
 <section id="about" class="section">
-  <div class="container">
-    <h2 class="section-title">About Me</h2>
-    <p class="about-text">
-      我專注於前端開發，擅長使用現代網頁技術打造高效能與良好使用體驗的網站。
-      過去專案涵蓋產品頁面與互動式介面設計，重視細節與使用者感受。
-    </p>
+  <div class="container grid-layout">
+    <div class="about-image">
+       <img src="watermarked_img_13391894068141202305.png" alt="Detail" class="detail-img">
+    </div>
+    <div class="about-info">
+      <h2 class="section-title">THE STORY</h2>
+      <p class="about-text">
+        我專注於前端開發，以現代網頁技術打造如電影般的流暢體驗[cite: 7]。
+        重視光影細節與使用者情緒的傳遞，讓每一個網頁都不只是工具，而是一場視覺盛宴[cite: 7]。
+      </p>
+    </div>
   </div>
 </section>
 
-<section id="contact" class="section">
+<section id="contact" class="section footer-section">
   <div class="container">
-    <h2 class="section-title">Contact</h2>
-    <p>Email: <a href="mailto:you@email.com">soolt321040@email.com</a></p>
-    <p>GitHub: <a href="https://github.com/yourname" target="_blank">github.com/sherry</a></p>
-    <p>LinkedIn: <a href="https://linkedin.com/in/yourname" target="_blank">linkedin.com/in/sherry</a></p>
+    <h2 class="section-title">CREDITS</h2>
+    <div class="contact-grid">
+      <p>EMAIL // <a href="mailto:soolt321040@email.com">soolt321040@email.com</a>[cite: 7]</p>
+      <p>GITHUB // <a href="https://github.com/yourname" target="_blank">GIT/SHERRY</a>[cite: 7]</p>
+      <p>LINKEDIN // <a href="https://linkedin.com/in/yourname" target="_blank">IN/SHERRY</a>[cite: 7]</p>
+    </div>
   </div>
 </section>
 
